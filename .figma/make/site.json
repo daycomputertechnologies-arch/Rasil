@@ -1,0 +1,11 @@
+{
+  "title": "Rasli website",
+  "description": "Explore RASLI’s sustainability and leadership training, professional development, and advisory services for African businesses, institutions, and future leaders.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
